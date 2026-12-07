@@ -9,6 +9,8 @@ It compiles a closed rule AST (`RuleSet`, `Condition`, `ValueMerge`, `TierCap`, 
 [![Dependencies](https://img.shields.io/badge/deps-stdlib%20only-brightgreen.svg)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
+![living-rulebook terminal walkthrough](assets/demo.gif)
+
 ## Why standard approaches break
 
 | Failure mode | What naive setups do | What living-rulebook guarantees mechanically |
