@@ -172,16 +172,16 @@ MIT. See [LICENSE](LICENSE).
 <!-- PORTFOLIO_STACK_START -->
 ## Part of the Proof-Carrying Agents stack
 
-This repository belongs to **Layer 3. Governed memory and operator workspaces** in Mark Lerner's open-source [Proof-Carrying Agents portfolio](https://github.com/MarkLernReBar). Every repository replaces prompt guesswork with a mechanical check you can verify offline.
+This repository belongs to **Layer 3. Governed memory, proactive loops, and operator workspaces** in Mark Lerner's open-source [Proof-Carrying Agents portfolio](https://github.com/MarkLernReBar). Every repository replaces prompt guesswork with a mechanical check you can verify offline.
 
 | Repository | Mechanical guarantee |
 | --- | --- |
-| [decisions-harness](https://github.com/MarkLernReBar/decisions-harness) | Operator agent workspace with live source-backed artifacts, step-by-step rewind, and taught skills |
-| **living-rulebook** (this repo) | Human-in-the-loop rule calibration with frozen scenario forks, AST-compiled English logic docs, and SHA-256 bundles |
-| [binah](https://github.com/MarkLernReBar/binah) | Governed organizational memory engine with PostgreSQL RLS, reviewed proposals, and read receipts |
-| [langgraph-tenant-memory](https://github.com/MarkLernReBar/langgraph-tenant-memory) | PgBouncer-safe tenant pools, deferred LRU retirement, and zero-fallback routing |
-| [scoped-agent-kg](https://github.com/MarkLernReBar/scoped-agent-kg) | Single-Cypher-tx Neo4j staged commits with outbox and natural-key edge deduplication |
-| [decision-spec](https://github.com/MarkLernReBar/decision-spec) | YAML decision compiler with selection over generation and conformal calibration |
+| [proactive-agent-loop](https://github.com/MarkLernReBar/proactive-agent-loop) | Self-hosted proactive agent runtime with quiet attention budgets, nightly dreaming, 2-hop procedural graphs, and skill ablation linting |
+| **living-rulebook** (this repo) | Human-in-the-loop rule calibration from spreadsheet and English edits to frozen scenario forks, AST logic docs, and SHA-256 bundles |
+| [binah](https://github.com/MarkLernReBar/binah) | Full-stack RLS organizational memory engine with pairwise Trainer and nightly consolidation |
+| [langgraph-tenant-memory](https://github.com/MarkLernReBar/langgraph-tenant-memory) | PgBouncer-safe SET LOCAL LangGraph pools and grant-monotonic 4-window memory mounts |
+| [scoped-agent-kg](https://github.com/MarkLernReBar/scoped-agent-kg) | Transactional Neo4j agent KG with NodeIndexSeek tenant lenses and canonical edge dedup |
+| [decisions-harness](https://github.com/MarkLernReBar/decisions-harness) | 19-ADR operator agent workspace with live source-backed artifacts and step rewind |
 
-Explore all 6 layers and the complete architecture map on the [MarkLernReBar profile](https://github.com/MarkLernReBar).
+Explore all 6 layers and the complete 50-repository architecture map on the [MarkLernReBar profile](https://github.com/MarkLernReBar).
 <!-- PORTFOLIO_STACK_END -->
